@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mini Cloud Storage</title>
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="bg-white shadow">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V7M16 3v4M8 3v4m-4 6h16"></path></svg>
+        <h1 class="text-xl font-semibold">Mini Cloud Storage</h1>
+      </div>
+      <div class="text-sm text-gray-500">S3 + RDS demo</div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8">
+    <!-- Upload card -->
+    <section class="mb-8">
+      <div class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-lg font-medium mb-4">Unggah Berkas</h2>
+        <div class="flex items-center gap-4">
+          <input id="fileInput" type="file" class="hidden" />
+          <label for="fileInput" id="fileLabel" class="px-4 py-2 bg-blue-600 text-white rounded cursor-pointer hover:bg-blue-700">Pilih Berkas</label>
+          <button id="uploadBtn" class="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700">Unggah</button>
+          <div id="uploadStatus" class="text-sm text-gray-500"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Files list -->
+    <section>
+      <div class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-lg font-medium mb-4">Daftar Berkas</h2>
+        <div class="overflow-x-auto">
+          <table class="min-w-full divide-y divide-gray-200" id="filesTable">
+            <thead class="bg-gray-50">
+              <tr>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Nama Berkas</th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Ukuran</th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Tanggal Unggah</th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="filesBody" class="bg-white divide-y divide-gray-200">
+              <!-- Rows akan diisi oleh JavaScript -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <!-- Watermark / Footer -->
+  <footer class="fixed bottom-0 w-full bg-gray-100 text-center py-2 text-sm text-gray-600 shadow-inner z-10 pointer-events-auto">
+    <div class="max-w-6xl mx-auto px-4">
+      Developed by Maulana Seno Aji Yudhantara (Seno) - 152022065 | Institut Teknologi Nasional Bandung | Mata Kuliah Cloud Computing (IFB-452) | Dosen: Diash Firdaus M.T.
+    </div>
+  </footer>
+</body>
+</html>
