@@ -248,6 +248,3 @@ Respons sukses (200):
 - URL publik yang dibentuk menggunakan gaya virtual-hosted (`https://{bucket}.s3.{region}.amazonaws.com/{key}`). Pastikan kebijakan bucket dan ACL sesuai kebutuhan akses.
 - Untuk produksi, gunakan pengelolaan kredensial yang aman (secrets manager), enkripsi koneksi database, dan pembatasan izin minimal untuk IAM role.
 
----
-
-Jika Anda menghendaki bantuan lebih lanjut — misalnya menambahkan autentikasi, pengujian otomatis, atau integrasi CI/CD — beri tahu saya dan saya akan menyiapkan langkah berikutnya.
